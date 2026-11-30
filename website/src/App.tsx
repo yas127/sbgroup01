@@ -175,7 +175,7 @@ export function App() {
         <footer className="site-footer" role="contentinfo">
           <div className="footer-content">
             <div className="footer-brand-col">
-              <span className="footer-group-name">SIXFOLD // GROUP 01</span>
+              <span className="footer-group-name">GROUP 01</span>
               <p className="footer-report-name">
                 Sun Pharmaceutical Industries Limited · Comprehensive Institutional Equity &amp; Information Systems Dossier
               </p>

@@ -39,8 +39,7 @@ export const Header: React.FC<HeaderProps> = ({
 
         {/* Wordmark replicating template "LOREM  vector / eps.10" */}
         <div className="header-brand" onClick={() => onSelectSection('roster')} role="button" tabIndex={0}>
-          <span className="brand-title">SIXFOLD</span>
-          <span className="brand-badge">GROUP 01</span>
+          <span className="brand-title">GROUP 01</span>
           <span className="brand-subtitle">BMS · 1ST SEM 2026</span>
         </div>
       </div>

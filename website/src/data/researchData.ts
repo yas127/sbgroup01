@@ -16,7 +16,7 @@ export const COURSE_INFO = {
   semester: '1st Semester 2026',
   program: 'Bachelors of Management Studies (BMS)',
   groupNumber: 'Group 01',
-  groupName: 'Sixfold',
+  groupName: 'Group 01',
   subjectCompany: 'Sun Pharmaceutical Industries Limited',
   tickerBSE: '524715',
   tickerNSE: 'SUNPHARMA',

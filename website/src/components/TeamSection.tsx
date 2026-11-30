@@ -13,7 +13,7 @@ export function TeamSection() {
           <div className="section-top-flex">
             <div>
               <span className="eyebrow">10 / THE PEOPLE BEHIND THE WORK</span>
-              <h2 id="team-heading">Meet Sixfold.</h2>
+              <h2 id="team-heading">Meet Group 01.</h2>
             </div>
             <span className="team-count-badge font-stats">06 / 06 MEMBERS</span>
           </div>

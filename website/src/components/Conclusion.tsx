@@ -50,7 +50,7 @@ export function Conclusion({ onOpenDoc }: ConclusionProps) {
             </button>
 
             <a href="#team" className="btn btn-outline-dark">
-              <span>Meet Sixfold Researchers</span>
+              <span>Meet Group 01 Researchers</span>
               <ArrowRight size={15} />
             </a>
           </div>

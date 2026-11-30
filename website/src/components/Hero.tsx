@@ -124,7 +124,6 @@ export const Hero: React.FC<HeroProps> = ({ onExplore, onSelectSection }) => {
           {/* Academic Eyebrow Strip */}
           <div className="hero-academic-tag">
             <span className="tag-pill-solid">GROUP 01</span>
-            <span className="tag-group-name">SIXFOLD</span>
             <span className="tag-dot-sep">·</span>
             <span className="tag-course">
               <GraduationCap size={14} className="inline-icon" />
@@ -149,7 +148,7 @@ export const Hero: React.FC<HeroProps> = ({ onExplore, onSelectSection }) => {
             <div className="roster-card-header">
               <div className="roster-header-title">
                 <Users size={16} className="roster-icon" />
-                <span>GROUP 01 — SIXFOLD ROSTER</span>
+                <span>GROUP 01 ROSTER</span>
               </div>
               <span className="roster-header-badge">6 MEMBERS · ASCENDING ROLL NO.</span>
             </div>

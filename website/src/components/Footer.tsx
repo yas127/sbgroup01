@@ -16,7 +16,7 @@ export function Footer({ onOpenDoc }: FooterProps) {
         <div className="footer-top-grid">
           {/* Col 1: Wordmark & Core Mandate */}
           <div className="footer-brand-col">
-            <div className="footer-brand-wordmark font-heading">SIXFOLD.</div>
+            <div className="footer-brand-wordmark font-heading">GROUP 01.</div>
             <div className="footer-course-tag">
               {COURSE_INFO.courseName} · {COURSE_INFO.groupNumber}
             </div>
@@ -35,7 +35,7 @@ export function Footer({ onOpenDoc }: FooterProps) {
             </div>
           </div>
 
-          {/* Col 2: Sixfold Researchers */}
+          {/* Col 2: Group 01 Researchers */}
           <div className="footer-team-col">
             <span className="footer-col-title font-stats">THE RESEARCH COLLECTIVE</span>
             <ul className="footer-members-list">
@@ -59,7 +59,7 @@ export function Footer({ onOpenDoc }: FooterProps) {
               <li><a href="#findings">Empirical Findings</a></li>
               <li><a href="#recommendations">Recommendations</a></li>
               <li><a href="#limitations">Limitations &amp; Lawsuits</a></li>
-              <li><a href="#team">Meet Sixfold</a></li>
+              <li><a href="#team">Meet Group 01</a></li>
               <li><a href="#quiz">Knowledge Challenge</a></li>
               <li><a href="#references">Bibliography</a></li>
             </ul>

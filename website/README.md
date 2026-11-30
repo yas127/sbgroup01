@@ -1,4 +1,4 @@
-# SUN PHARMA RESEARCH DOSSIER — GROUP 01 (SIXFOLD)
+# SUN PHARMA RESEARCH DOSSIER — GROUP 01
 ### Introduction to Information Systems (1st Sem – 2026) · Bachelors of Management Studies (BMS)
 
 A complete, polished, multi-section institutional research web application presenting the 259-page university evaluation dossier on **Sun Pharmaceutical Industries Limited**.
@@ -22,7 +22,7 @@ A complete, polished, multi-section institutional research web application prese
 
 * **Background Palette**: Smooth, full-bleed gradient transitioning from coral-pink (`#EE6677`) through peach-orange (`#F28C6E`) into purple (`#8A5BA8`) and deep oceanic blue (`#1B4A94` to `#123A78`).
 * **3D Liquid Blob**: Floating SVG organic wave behind the hero content with layered specular highlights, glossy gradients, and subtle floating animation (`@keyframes floatBlob`).
-* **Left Vertical Rail**: Translucent dark navigation bar (`#121218`) with rotated vertical labels (`GROUP 01 // SIXFOLD`, `01 QUALITATIVE`, `02 QUANTITATIVE`, `03 FINANCIAL`), peach divider lines, and active status indicators. Collapses into a hamburger menu on mobile.
+* **Left Vertical Rail**: Translucent dark navigation bar (`#121218`) with rotated vertical labels (`GROUP 01`, `01 QUALITATIVE`, `02 QUANTITATIVE`, `03 FINANCIAL`), peach divider lines, and active status indicators. Collapses into a hamburger menu on mobile.
 * **Typography**: Condensed bold uppercase titles (`Bebas Neue` / `Barlow Condensed`) with two-tone header styling (first word lavender `#9D8CFF`, second word white `#FFFFFF`). Body text in clean, legible `Inter` / `Poppins`.
 * **Outlined Ghost Numerals**: Large stroke numerals (`01`, `02`, `03`) anchoring section carousels.
 * **Dual-Card Carousel**: Featured dark card (`#1E1E1E`) and peach card (`#F28C6E`) pairing with circular arrow navigation buttons (`<` and `>`).

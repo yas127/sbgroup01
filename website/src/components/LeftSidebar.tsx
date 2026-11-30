@@ -14,7 +14,7 @@ export const LeftSidebar: React.FC<LeftSidebarProps> = ({
   onCloseMobile,
 }) => {
   const sections = [
-    { id: 'roster', label: 'GROUP 01 // SIXFOLD', num: '00' },
+    { id: 'roster', label: 'GROUP 01 ROSTER', num: '00' },
     { id: 'qualitative', label: '01 QUALITATIVE', num: '01' },
     { id: 'quantitative', label: '02 QUANTITATIVE', num: '02' },
     { id: 'financial', label: '03 FINANCIAL', num: '03' },
@@ -64,7 +64,7 @@ export const LeftSidebar: React.FC<LeftSidebarProps> = ({
       {/* Mobile Drawer Menu */}
       <div className={`mobile-nav-drawer ${mobileOpen ? 'open' : ''}`}>
         <div className="mobile-drawer-header">
-          <span className="mobile-drawer-title">GROUP 01 // SIXFOLD</span>
+          <span className="mobile-drawer-title">GROUP 01 ROSTER</span>
           <button 
             type="button" 
             className="mobile-drawer-close"

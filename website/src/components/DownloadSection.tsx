@@ -78,7 +78,7 @@ export const DownloadSection: React.FC<DownloadSectionProps> = ({ onOpenAuditMod
               </p>
               <ul className="artifact-bullets">
                 <li><CheckCircle size={14} className="check-ico" /> Formatted Editorial Tables &amp; Academic Sections</li>
-                <li><CheckCircle size={14} className="check-ico" /> Group 01 (SixFold) Full Course Dossier</li>
+                <li><CheckCircle size={14} className="check-ico" /> Group 01 Full Course Dossier</li>
                 <li><CheckCircle size={14} className="check-ico" /> Native Word Styles, Numbering &amp; XML Structure</li>
               </ul>
             </div>
